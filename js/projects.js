@@ -66,7 +66,6 @@ function initProjectsGrid() {
                 <span class="preview-dot"></span>
                 <span class="preview-dot"></span>
                 <span class="preview-dot"></span>
-                <span class="preview-title-bar">${p.browserUrl}</span>
               </div>
               <div class="preview-media-container">${mediaHtml}
               </div>
