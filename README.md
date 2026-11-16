@@ -52,7 +52,7 @@ This portfolio is architected around two complementary engineering strengths:
 | Track | System | Architecture Stack | Verified Scale / Metric |
 | :--- | :--- | :--- | :--- |
 | **UPLB OCS** | **DTOCS-CFNR: Document Tracker & Kiosk Management System** | PHP 5.5+/8.x, MySQL/MariaDB, Node.js WebSockets, DataTables, Chart.js 4.4 | Real-Time Queue Sync, CSAR Live Integration, 9 Screenshots |
-| **UPLB OCS** | **Essentials Hub: Student Welfare Pantry & Resource Management Platform** | PHP (PDO), MySQL, Touchscreen Kiosk, Daily Quota Bounds, Chart.js | Daily Quota Enforcement, 100% Audit Integrity, 6 Screenshots |
+| **UPLB OCS** | **Essentials Hub: Student Welfare Pantry & Resource Management Platform** | PHP (PDO), MySQL, Touchscreen Kiosk, Daily Quota Bounds, Chart.js | Daily Quota Enforcement, 100% Audit Integrity, 5 Screenshots |
 | **Commercial** | **Atlas Trucking & Multi-Hub Freight Operations Platform** | Next.js 16 (App Router), Expo 53, Firebase Firestore, Turborepo | 1,222 Commits, Multi-Island Logistics Hubs, SHA-256 Seals |
 | **Commercial** | **VOCO Operations Floor & Dispatch Workstation** | Next.js 16 (App Router), React 19, Tailwind CSS v4, PostgreSQL | Real-Time Caller Telemetry & Dispatch Workstation, 6 Screenshots |
 | **Commercial** | **VOCO Client Acquisition Portal & Staffing Platform** | Next.js 16 (Turbopack), React 19, Server Actions, PostgreSQL | 37/40 Heuristics Score, WCAG AA Compliant, 3 Screenshots |

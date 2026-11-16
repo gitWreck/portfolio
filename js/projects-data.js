@@ -103,10 +103,6 @@ const PROJECT_DETAILS = {
         url: 'assets/screenshots/dtocs-essential-hub/screenshots/07_essential_hub_confirmation.png'
       },
       {
-        title: 'Administrative Claims Log, Student Wishlists & Item History Records',
-        url: 'assets/screenshots/dtocs-essential-hub/screenshots/07_essential_hub_log.png'
-      },
-      {
         title: 'Welfare Demand Analytics Dashboard, KPI Cards & Item Utilization Trends',
         url: 'assets/screenshots/dtocs-essential-hub/screenshots/07_essential_hub_statistics.png'
       }
