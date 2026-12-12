@@ -14,6 +14,7 @@ Media files, galleries, and system screenshots are organized into project direct
 | `va-voco-admin-side` | `assets/screenshots/va-voco-admin-side/screenshots/` | High-throughput caller telemetry, real-time dispatch dashboard, and agent workstation |
 | `va-voco-client-side` | `assets/screenshots/va-voco-client-side/screenshots/` | High-converting landing, accessible service detail modals, and Next.js 16 Server Actions |
 | `symbiopic` | `assets/screenshots/symbiopic/screenshots/` | Android ML camera classification, companion planting guide, and Cloud Firestore sync |
+| `to-do-tracker` | `assets/screenshots/to-do-tracker/screenshots/` | DevTracker PWA board, drift-resilient stopwatch, PiP timer, calendar view, and accomplishment reports |
 
 ---
 
@@ -25,3 +26,4 @@ Media files, galleries, and system screenshots are organized into project direct
 - **VOCO Operations Floor**: [`assets/screenshots/va-voco-admin-side/README.md`](va-voco-admin-side/README.md)
 - **VOCO Client Portal**: [`assets/screenshots/va-voco-client-side/README.md`](va-voco-client-side/README.md)
 - **SymBioPic Platform**: [`assets/screenshots/symbiopic/README.md`](symbiopic/README.md)
+- **DevTracker PWA**: [`assets/screenshots/to-do-tracker/README.md`](to-do-tracker/README.md)

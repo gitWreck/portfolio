@@ -307,6 +307,46 @@ const PROJECT_DETAILS = {
         url: 'assets/screenshots/symbiopic/screenshots/06_details.png'
       }
     ]
+  },
+  'to-do-tracker': {
+    id: 'to-do-tracker',
+    title: 'DevTracker: Drift-Resilient Work & Time Tracking PWA',
+    tagline: 'Developer-focused task persistence, drift-resilient stopwatch/Pomodoro engine, official accomplishment reports, and private Supabase cloud sync.',
+    track: 'commercial',
+    trackLabel: 'Developer Productivity PWA',
+    badgeText: 'Productivity PWA & Cloud Sync',
+    status: 'Production PWA',
+    date: 'November 2026',
+    dateSort: '2026-11-04',
+    previewImg: 'assets/screenshots/to-do-tracker/screenshots/01_dashboard_pending_tasks.jpeg',
+    previewAlt: 'DevTracker Work & Time Tracking PWA Dashboard',
+    summary: 'Lightweight developer work and time tracking PWA combining a drift-resilient live stopwatch, Pomodoro cycles, and Picture-in-Picture floating timer with day-to-day task rollover, official accomplishment report exports (CSV, Markdown, printable PDF), and Supabase Realtime cloud sync with full localStorage offline fallback.',
+    tags: ['React 19', 'TypeScript', 'Vite 8', 'Tailwind CSS v4', 'Supabase', 'PWA'],
+    cardMetric: 'Realtime Cloud Sync · Offline-First PWA',
+    stack: 'React 19, TypeScript, Vite 8, Tailwind CSS v4, Supabase (PostgreSQL RLS, Google OAuth, Realtime), Document Picture-in-Picture API, Vercel',
+    metric: 'Drift-Resilient Timer · Offline Mutation Queue · PDF/CSV/MD Exports',
+    scope: 'Full-Stack Progressive Web App (Desktop & Mobile)',
+    problem: 'Developers juggling multiple projects and daily administrative deliverables often lose tracked hours to tab-throttled browser timers, manual task rollover across days, and tedious end-of-week accomplishment reporting.',
+    solution: 'Engineered DevTracker as an offline-first PWA using timestamp-delta timers (Date.now() - startTime), an always-on-top Document Picture-in-Picture mini-widget, an Idle Timer Guard for overnight sessions, automatic date-grouped task rollover with "The Big 3" pinning, and filterable CSV, Weekly Markdown, and printable PDF accomplishment reports backed by Supabase RLS, Realtime sync, and a local offline mutation queue.',
+    outcome: 'Eliminated timer drift and manual end-of-week report assembly while delivering instant cross-device state synchronization between desktop and mobile with zero data loss when working offline.',
+    screenshots: [
+      {
+        title: 'Main Task Board, Active Timer Dock & Pending Tasks View',
+        url: 'assets/screenshots/to-do-tracker/screenshots/01_dashboard_pending_tasks.jpeg'
+      },
+      {
+        title: 'Create New Task Modal with Date Presets & Project Tagging',
+        url: 'assets/screenshots/to-do-tracker/screenshots/02_create_new_task_modal.jpeg'
+      },
+      {
+        title: 'Task Editor Modal with Subtasks, Context & Time Entry Controls',
+        url: 'assets/screenshots/to-do-tracker/screenshots/03_edit_task_modal.jpeg'
+      },
+      {
+        title: 'Retroactive Work Logger Modal for Single & Multi-Day Intervals',
+        url: 'assets/screenshots/to-do-tracker/screenshots/04_log_past_work_modal.jpeg'
+      }
+    ]
   }
 };
 

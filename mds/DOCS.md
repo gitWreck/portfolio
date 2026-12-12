@@ -105,10 +105,12 @@ graph TD
   - *VOCO Operations Floor & Dispatch Workstation* (`va-voco-admin-side` — Next.js 16, PostgreSQL pg pool, caller workstation)
   - *VOCO Client Acquisition Portal & Staffing Platform* (`va-voco-client-side` — Next.js 16 Server Actions, WCAG AA)
   - *SymBioPic: Crop Classification & Companion Planting Platform* (`symbiopic` — Android Java 8, TensorFlow Lite on-device ML, Firebase)
+  - *DevTracker: Drift-Resilient Work & Time Tracking PWA* (`to-do-tracker` — React 19, TypeScript, Vite 8, Tailwind CSS v4, Supabase Realtime)
 - [x] Integrate real Atlas Trucking platform screenshots (12 web & mobile captures).
 - [x] Integrate real VOCO Operations Floor platform screenshots (6 workstation captures).
 - [x] Integrate real VOCO Client Acquisition Portal platform screenshots (3 landing & capabilities captures).
 - [x] Integrate real SymBioPic mobile ML screenshots (5 app & classification captures).
+- [x] Integrate real DevTracker PWA screenshots (4 dashboard & modal captures).
 - [x] Integrated real DTOCS screenshots (`assets/screenshots/dtocs/screenshots/`).
 - [x] Integrated real Essentials Hub screenshots (`assets/screenshots/dtocs-essential-hub/screenshots/`).
 

@@ -173,3 +173,10 @@
   color: var(--forestry-base);
   font-weight: 500;
 }
+
+.form-status.error {
+  background: rgba(220, 38, 38, 0.08);
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  color: var(--danger);
+  font-weight: 500;
+}
