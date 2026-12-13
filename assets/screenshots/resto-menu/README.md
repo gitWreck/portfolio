@@ -1,6 +1,7 @@
 # Resto Menu System
 
-**Documentation Generated**: December 13, 2026
+**Project Initiated**: June 9, 2026  
+**Documentation Generated**: December 13, 2026  
 
 **Resto Menu System** is a local-first restaurant menu, QR table ordering, live kitchen display, and daily finance web application built with **Next.js 15**, **React 19**, and **Local PostgreSQL**. Guests scan a table QR code on shop Wi-Fi to browse dishes, customize modifiers, and send orders without creating an account. Incoming orders stream in real time via **Server-Sent Events (SSE)** to the kitchen board (`/staff`), cashier ledger (`/finance`), and each guest's live order status tracker (`/status`), while managers control dishes, photos, pricing, and printable table QR cards from `/admin` and `/qr`.
 
