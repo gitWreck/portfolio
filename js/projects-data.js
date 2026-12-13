@@ -326,7 +326,7 @@ const PROJECT_DETAILS = {
     stack: 'React 19, TypeScript, Vite 8, Tailwind CSS v4, Supabase (PostgreSQL RLS, Google OAuth, Realtime), Document Picture-in-Picture API, Vercel',
     metric: 'Drift-Resilient Timer · Offline Mutation Queue · PDF/CSV/MD Exports',
     scope: 'Full-Stack Progressive Web App (Desktop & Mobile)',
-    problem: 'Developers juggling multiple projects and daily administrative deliverables often lose tracked hours to tab-throttled browser timers, manual task rollover across days, and tedious end-of-week accomplishment reporting.',
+    problem: 'I started making this since I realize i dont really have a proper tracker of my tasks. Also developers juggling multiple projects and daily administrative deliverables often lose tracked hours to tab-throttled browser timers, manual task rollover across days, and tedious end-of-week accomplishment reporting.',
     solution: 'Engineered DevTracker as an offline-first PWA using timestamp-delta timers (Date.now() - startTime), an always-on-top Document Picture-in-Picture mini-widget, an Idle Timer Guard for overnight sessions, automatic date-grouped task rollover with "The Big 3" pinning, and filterable CSV, Weekly Markdown, and printable PDF accomplishment reports backed by Supabase RLS, Realtime sync, and a local offline mutation queue.',
     outcome: 'Eliminated timer drift and manual end-of-week report assembly while delivering instant cross-device state synchronization between desktop and mobile with zero data loss when working offline.',
     screenshots: [
@@ -345,6 +345,54 @@ const PROJECT_DETAILS = {
       {
         title: 'Retroactive Work Logger Modal for Single & Multi-Day Intervals',
         url: 'assets/screenshots/to-do-tracker/screenshots/04_log_past_work_modal.jpeg'
+      }
+    ]
+  },
+  'resto-menu': {
+    id: 'resto-menu',
+    title: 'Resto Menu System: QR Ordering, Live KDS & Finance Ledger',
+    tagline: 'Local-first restaurant QR table ordering, real-time SSE kitchen display board, daily finance ledger, and printable A4 QR studio.',
+    track: 'commercial',
+    trackLabel: 'Hospitality & POS Operations',
+    badgeText: 'Restaurant QR & Live KDS',
+    status: 'Local-First Web App',
+    date: 'December 2026',
+    dateSort: '2026-12-13',
+    previewImg: 'assets/screenshots/resto-menu/screenshots/kitchen-board-staff.jpeg',
+    previewAlt: 'Resto Menu System Real-Time Kitchen Display Board',
+    summary: 'Local-first restaurant menu, QR table ordering, live kitchen display, and daily finance web application built with Next.js 15, React 19, and PostgreSQL. Guests scan a table QR code on shop Wi-Fi to customize dishes and send orders with zero login, while Server-Sent Events (SSE) stream live tickets to the kitchen board, cashier ledger, and guest order trackers.',
+    tags: ['Next.js 15', 'React 19', 'PostgreSQL', 'Server-Sent Events', 'Tailwind CSS', 'QR Studio'],
+    cardMetric: 'Live SSE KDS · Server-Side Price Integrity',
+    stack: 'Next.js 15 (App Router), React 19, Local PostgreSQL (pg), Server-Sent Events (SSE), Tailwind CSS 3.4, Node crypto.scrypt & HMAC Auth, qrcode, Web Audio API',
+    metric: 'Zero-Login Table QR · Real-Time SSE Streams · A4 Print QR Studio',
+    scope: 'Full-Stack Local-First Hospitality Platform (Guest, Kitchen, Cashier, Admin)',
+    problem: 'Independent restaurants face recurring SaaS POS fees, unreliable cloud internet during peak dinner service, and slow paper ticket handoffs between dining tables, the kitchen line, and the cashier counter.',
+    solution: 'Built a local-first Next.js 15 + PostgreSQL platform running on shop LAN Wi-Fi. Implemented zero-login table QR ordering with server-side price recalculation, HMAC-signed guest order status URLs, a 4-lane SSE Kitchen Display System with Web Audio chimes and 5-second undo recovery, a live daily finance ledger, a compact menu/photo admin editor, and an offline A4 printable QR card studio.',
+    outcome: 'Eliminated third-party POS subscription costs and internet outage downtime while synchronizing dining tables, kitchen prep lanes, and cashier settlements in real time over local Wi-Fi.',
+    screenshots: [
+      {
+        title: 'Real-Time 4-Lane Kitchen Display Board (/staff) with Overdue Timers',
+        url: 'assets/screenshots/resto-menu/screenshots/kitchen-board-staff.jpeg'
+      },
+      {
+        title: 'Compact Menu Admin & Local Dish Photo Editor (/admin)',
+        url: 'assets/screenshots/resto-menu/screenshots/menu-admin.png'
+      },
+      {
+        title: 'Offline Printable Table QR Studio (/qr) with A4 Layout Presets',
+        url: 'assets/screenshots/resto-menu/screenshots/qr-tables-admin.png'
+      },
+      {
+        title: 'Guest QR Menu & Interactive Modifier Selection (Mobile)',
+        url: 'assets/screenshots/resto-menu/screenshots/customer-menu-mobile.png'
+      },
+      {
+        title: 'Live Token-Scoped Guest Order Status Tracker (Desktop)',
+        url: 'assets/screenshots/resto-menu/screenshots/order-status-desktop.jpeg'
+      },
+      {
+        title: 'Live Token-Scoped Guest Order Status Tracker (Mobile)',
+        url: 'assets/screenshots/resto-menu/screenshots/order-status-mobile.jpeg'
       }
     ]
   }

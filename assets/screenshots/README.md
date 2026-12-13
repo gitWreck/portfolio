@@ -15,6 +15,7 @@ Media files, galleries, and system screenshots are organized into project direct
 | `va-voco-client-side` | `assets/screenshots/va-voco-client-side/screenshots/` | High-converting landing, accessible service detail modals, and Next.js 16 Server Actions |
 | `symbiopic` | `assets/screenshots/symbiopic/screenshots/` | Android ML camera classification, companion planting guide, and Cloud Firestore sync |
 | `to-do-tracker` | `assets/screenshots/to-do-tracker/screenshots/` | DevTracker PWA board, drift-resilient stopwatch, PiP timer, calendar view, and accomplishment reports |
+| `resto-menu` | `assets/screenshots/resto-menu/screenshots/` | Local-first QR table ordering, 4-lane SSE kitchen display board, menu admin, and A4 QR print studio |
 
 ---
 
@@ -27,3 +28,4 @@ Media files, galleries, and system screenshots are organized into project direct
 - **VOCO Client Portal**: [`assets/screenshots/va-voco-client-side/README.md`](va-voco-client-side/README.md)
 - **SymBioPic Platform**: [`assets/screenshots/symbiopic/README.md`](symbiopic/README.md)
 - **DevTracker PWA**: [`assets/screenshots/to-do-tracker/README.md`](to-do-tracker/README.md)
+- **Resto Menu System**: [`assets/screenshots/resto-menu/README.md`](resto-menu/README.md)
